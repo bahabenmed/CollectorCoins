@@ -6,6 +6,10 @@ A small space-themed desktop game written in Java using Swing and AWT, developed
 
 Move the shuttle with the left and right arrow keys. Collect falling coins to earn five points each and avoid aliens. A collision with an alien ends the game. Relaunch the application to play again.
 
+## Gameplay Screenshot
+
+![CollectorCoins Gameplay](gameplay.png)
+
 ## Technical concepts
 
 - Object-oriented design with a shared `GameObject` interface
